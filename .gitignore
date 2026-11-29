@@ -1,0 +1,19 @@
+# Build outputs
+build/
+bin/
+obj/
+*.user
+
+# Release archives (attach to GitHub Releases instead of committing)
+dist/*.zip
+dist/**/*.zip
+
+# Binary artifacts
+*.dll
+*.pdb
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
